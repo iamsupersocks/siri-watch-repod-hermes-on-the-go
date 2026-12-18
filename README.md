@@ -1,14 +1,37 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/supersocks/dark.svg">
+  <img src=".github/supersocks/light.svg" alt="A voice waveform on a wristwatch, in ASCII" width="420">
+</picture>
+
 # Siri Watch RePod: Hermes On The Go
 
+**Talk to Hermes through Siri on your Apple Watch and hear the reply on your wrist.**
+
+An Apple Shortcuts walkthrough for iPhone and Apple Watch, with a RePod-style case as an optional way to carry the watch.
+
 <p>
+  <a href="#what-you-need"><img src="https://img.shields.io/badge/Setup-Apple%20Shortcuts-376b9c?style=flat-square" alt="Setup: Apple Shortcuts"></a>
+  <a href="#step-1-prepare-your-hermes-endpoint"><img src="https://img.shields.io/badge/Endpoint-Hermes-ad511d?style=flat-square" alt="Endpoint: Hermes"></a>
+</p>
+
+<p><strong><a href="#shortcut-overview">Build the shortcut →</a></strong></p>
+
+<p>
+  <a href="#field-note">Field note</a> ·
+  <a href="#what-you-need">Requirements</a> ·
+  <a href="#step-9-test-on-iphone-first">Test on iPhone</a> ·
+  <a href="#troubleshooting">Troubleshooting</a>
+</p>
+
+</div>
+
+<p align="center">
   <img src="assets/hermes-on-the-go-hero.jpg" alt="Apple Watch carried in an orange RePod-style case" width="520">
 </p>
 
-Turn an Apple Watch in a RePod-style carry case into a tiny Siri gateway for Hermes.
-
 This repo documents a lightweight Apple Shortcuts flow: speak to Siri on the watch, send the dictated request to a Hermes endpoint, then hear or read the answer back without pulling out a phone or laptop.
-
-The goal is simple: Hermes, on the go.
 
 > Not affiliated with Apple, Siri, Apple Watch, Hermes, Hermes Paris, or RePod. Product names are used only to describe the workflow.
 
